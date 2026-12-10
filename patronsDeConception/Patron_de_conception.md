@@ -81,6 +81,12 @@ Contrairement à une classe traditionnelle, dont le constructeur permet généra
 
 Cette approche permet notamment d'utiliser une initialisation paresseuse (*Lazy Initialization*), c'est-à-dire que l'objet est créé uniquement lorsqu'il est demandé pour la première fois.
 
+Le diagramme suivant illustre la structure du patron Singleton à travers sa modélisation UML, ainsi que son utilisation par plusieurs composants d'une application. Il permet de visualiser comment différents objets peuvent accéder à une même instance de la classe.
+
+![Diagramme UML illustrant le patron Singleton et son utilisation par plusieurs composants](images/singleton.png)
+
+*Figure 1 — Modélisation UML et utilisation du patron Singleton.*
+
 ### Exemple concret : un journal d'événements
 
 Reprenons notre application composée de plusieurs services. Le système d'authentification, le service de paiement et le gestionnaire de commandes doivent tous pouvoir enregistrer des événements dans un même journal.
@@ -124,13 +130,6 @@ La méthode `getInstance()` vérifie d'abord si une instance existe déjà. Si c
 On remarque également l'utilisation des mots-clés `synchronized` et `volatile`. Ils permettent de rendre cette implémentation adaptée à un environnement multithread. Le mécanisme utilisé est appelé *Double-Checked Locking*. La vérification est effectuée deux fois afin d'éviter de verrouiller inutilement la méthode à chaque appel, tout en garantissant que deux threads ne créent pas simultanément plusieurs instances.
 
 **Utilisation :**
-
-Le diagramme suivant illustre la structure du patron Singleton à travers sa modélisation UML, ainsi que son utilisation par plusieurs composants d'une application. Il permet de visualiser comment différents objets peuvent accéder à une même instance de la classe.
-
-![Diagramme UML illustrant le patron Singleton et son utilisation par plusieurs composants](images/singleton.png)
-
-*Figure 1 — Modélisation UML et utilisation du patron Singleton.*
-
 ```java
 public class Main {
 
