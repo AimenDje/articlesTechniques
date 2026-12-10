@@ -63,8 +63,6 @@ concret ainsi qu'une implémentation simplifiée en Java, tout en abordantleurs 
 ## Les patrons créationnels
 ### Patron singleton
 
-## Patron Singleton (Singleton)
-
 Dans le développement logiciel, certaines classes nécessitent qu'une seule instance soit créée et partagée par les différents composants d'une application. C'est notamment le cas d'un gestionnaire de configuration, d'un système de journalisation (*Logger*) ou encore d'un gestionnaire de ressources partagées. Dans ces situations, permettre la création de plusieurs instances pourrait entraîner des incohérences, une duplication inutile des ressources ou des difficultés à centraliser certaines opérations.
 
 Prenons l'exemple d'une application qui possède plusieurs composants, notamment un système d'authentification, un service de paiement et un gestionnaire de commandes. Chacun de ces composants doit pouvoir enregistrer les événements importants dans un journal d'activité. Une première approche consisterait à créer une nouvelle instance de la classe `Logger` dans chacun de ces composants. Cependant, cette solution pourrait rapidement devenir problématique si chaque instance possède son propre état ou tente de gérer indépendamment l'accès au même fichier.
@@ -127,7 +125,7 @@ On remarque également l'utilisation des mots-clés `synchronized` et `volatile`
 
 **Utilisation :**
 
-Le diagramme suivant illustre la structure du patron Singleton à travers sa modélisation UML, ainsi que son utilisation par plusieurs composants d'une application. Il permet de visualiser comment différents objets peuvent accéder à une même instance de la classe `Logger`.
+Le diagramme suivant illustre la structure du patron Singleton à travers sa modélisation UML, ainsi que son utilisation par plusieurs composants d'une application. Il permet de visualiser comment différents objets peuvent accéder à une même instance de la classe.
 
 ![Diagramme UML illustrant le patron Singleton et son utilisation par plusieurs composants](images/singleton.png)
 
@@ -148,7 +146,7 @@ public class Main {
     }
 }
 
-
+```
 
 
 
