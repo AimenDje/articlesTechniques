@@ -129,7 +129,7 @@ On remarque également l'utilisation des mots-clés `synchronized` et `volatile`
 
 Le diagramme suivant illustre la structure du patron Singleton à travers sa modélisation UML, ainsi que son utilisation par plusieurs composants d'une application. Il permet de visualiser comment différents objets peuvent accéder à une même instance de la classe `Logger`.
 
-![Diagramme UML illustrant le patron Singleton et son utilisation par plusieurs composants](images/patron-singleton-uml.webp)
+![Diagramme UML illustrant le patron Singleton et son utilisation par plusieurs composants](images/singleton.png)
 
 *Figure 1 — Modélisation UML et utilisation du patron Singleton.*
 
