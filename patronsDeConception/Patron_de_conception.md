@@ -148,25 +148,7 @@ public class Main {
     }
 }
 
-### Avantages
 
-Le patron Singleton présente plusieurs avantages :
-
-- **Instance unique :** garantit qu'une seule instance de la classe est utilisée par les différents composants de l'application.
-- **Accès centralisé :** fournit un point d'accès commun permettant de récupérer l'instance sans devoir la transmettre explicitement entre les différents composants.
-- **Gestion des ressources :** peut éviter la création répétée d'objets coûteux lorsque leur partage est réellement nécessaire.
-- **Contrôle de l'instanciation :** permet à la classe de gérer elle-même son cycle de création.
-
-### Limites
-
-Malgré ses avantages, le patron Singleton présente également certaines limites qu'il est important de considérer :
-
-- **Couplage global :** le fait de pouvoir accéder directement à l'instance depuis différentes parties du programme peut créer des dépendances difficiles à identifier et à gérer.
-- **Tests unitaires plus complexes :** il peut être difficile de remplacer l'instance par un objet simulé (*Mock*) lors des tests. De plus, un état conservé entre plusieurs tests peut entraîner des résultats inattendus.
-- **Concurrence entre les threads :** une implémentation incorrecte peut permettre la création de plusieurs instances lorsque plusieurs threads tentent d'accéder simultanément à l'objet.
-- **Responsabilités supplémentaires :** la classe doit gérer à la fois ses propres fonctionnalités et le contrôle de son instanciation.
-
-Dans les applications modernes, il est également fréquent de rencontrer des mécanismes d'injection de dépendances qui permettent de gérer le cycle de vie des objets à l'extérieur des classes elles-mêmes. Par exemple, le framework Spring permet de définir des composants dont la portée (*scope*) est Singleton par défaut. Cette approche permet de bénéficier d'une instance partagée sans nécessairement imposer à la classe de contrôler elle-même sa création.
 
 
 
